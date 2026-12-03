@@ -1,0 +1,20 @@
+EDA FINAL FINDINGS
+------------------
+Total students: 1000
+Total columns: 8
+Missing values: 0
+Duplicate rows: 0
+Highest average subject: reading score
+Overall average score: 67.77
+Completed preparation average: 72.67
+Not completed preparation average: 65.04
+T-test p-value: 0.000000
+Hypothesis conclusion: Reject H0: There is a statistically significant difference between the two groups.
+
+Potential outlier counts:
+math score: 8
+reading score: 6
+writing score: 5
+
+Note: IQR identifies potential outliers, not necessarily errors.
+Statistical association does not prove causation.
