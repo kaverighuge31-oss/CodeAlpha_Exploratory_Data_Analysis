@@ -91,7 +91,7 @@ CodeAlpha_EDA/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kaverighuge31-oss/CodeAlpha_Exploratory_Data_Analysis.git
 ```
 
 **2. Open the project folder**
